@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files (too large for git)
+*.txt
+!prompts/*.txt
+*.parquet
+*.csv
+*.tsv
+*.json
+!package.json
+*.pkl
+*.arrow
+*.jsonl
+*.xlsx
+
+# Model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.model
+*.klm
+*.arpa
+out/
+checkpoints/
+
+# Documents
+*.pdf
+*.pages
+*.docx
+*.key
+*.latex
+
+# Images (keep only assets/)
+/AzLlama-logo.webp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+*.env
+venv/
+.venv/
+
+# External repos (install as dependencies)
+litgpt/
+bigscience-dataprep/
+azGPT-LLaMA-tokenizer-perplexity/
+
+# Data directories
+texts/
+wikidump/
+data/azcorpus/
+data/azcorpus-raw/
+data/temp/
+flagged/
+
+# Misc
+*.log
+wandb/
+lightning_logs/
+
+# Large/sensitive files
+users.json
+responses.csv
+responses_excel.xlsx
+responses-*.csv
+evaluation.csv
+evaluation_clean.csv
+questions.csv
+output_model.klm
+
+# Thesis/presentation files
+thesis*.latex
+MSCSDA-Thesis-Template*
+*Thesis Defense*
+architecture.key
+architecture.pdf
